@@ -17,5 +17,5 @@ Being part of the Dastex Group allows us to offer our customers the combined str
 ## 🌐 Connect With Us
 
 * **pure11 Website:** [pure11.de](https://www.pure11.de)
-* **Dastex Group:** [dastex-group.com](https://dastex-group.com/))
+* **Dastex Group:** [dastex-group.com](https://dastex-group.com/)
 * **LinkedIn:** [pure11 GmbH](https://www.linkedin.com/company/pure11)
